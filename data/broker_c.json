@@ -1,0 +1,647 @@
+{
+  "account": "C-58213",
+  "exported_at": "2026-05-30T06:00:00Z",
+  "orders": [
+    {
+      "order_id": "C-1001",
+      "symbol": "MSFT",
+      "side": "BUY",
+      "currency": "USD",
+      "fills": [
+        {
+          "fill_id": "C-1001-1",
+          "executed_at": "2026-04-02T11:16:04Z",
+          "quantity": "34",
+          "price": 411.57,
+          "fee": 5.6
+        },
+        {
+          "fill_id": "C-1001-2",
+          "executed_at": "2026-04-02T11:16:10Z",
+          "quantity": "8",
+          "price": 413.94,
+          "fee": 1.32
+        },
+        {
+          "fill_id": "C-1001-3",
+          "executed_at": "2026-04-02T11:16:25Z",
+          "quantity": "15",
+          "price": 413.44,
+          "fee": 2.48
+        }
+      ]
+    },
+    {
+      "order_id": "C-1002",
+      "symbol": "MSFT",
+      "side": "buy",
+      "currency": "USD",
+      "fills": [
+        {
+          "fill_id": "C-1002-1",
+          "executed_at": "2026-04-10T08:37:23Z",
+          "quantity": "37",
+          "price": 394.53,
+          "fee": 5.84
+        },
+        {
+          "fill_id": "C-1002-2",
+          "executed_at": "2026-04-10T08:37:37Z",
+          "quantity": "36",
+          "price": 395.73,
+          "fee": 5.7
+        }
+      ]
+    },
+    {
+      "order_id": "C-1003",
+      "symbol": "AZN",
+      "side": "B",
+      "currency": "GBP",
+      "fills": [
+        {
+          "fill_id": "C-1003-1",
+          "executed_at": "2026-04-13T12:49:02+02:00",
+          "quantity": "10",
+          "price": 104.98,
+          "fee": 0.42
+        },
+        {
+          "fill_id": "C-1003-1",
+          "executed_at": "2026-04-13T12:49:02+02:00",
+          "quantity": "10",
+          "price": 104.98,
+          "fee": 0.42
+        },
+        {
+          "fill_id": "C-1003-3",
+          "executed_at": "2026-04-13T12:49:02+02:00",
+          "quantity": "15",
+          "price": 104.98,
+          "fee": 0.63
+        },
+        {
+          "fill_id": "C-1003-1",
+          "executed_at": "2026-04-13T12:49:03+02:00",
+          "quantity": "10",
+          "price": 104.98,
+          "fee": 0.42
+        },
+        {
+          "fill_id": "C-1003-1",
+          "executed_at": "2026-04-13T12:49:03+02:00",
+          "quantity": "10",
+          "price": 104.98,
+          "fee": 0.42
+        },
+        {
+          "fill_id": "C-1003-6",
+          "executed_at": "2026-04-13T12:49:03+02:00",
+          "quantity": "5",
+          "price": 104.98,
+          "fee": 0.21
+        }
+      ]
+    },
+    {
+      "order_id": "C-1004",
+      "symbol": "TSLA",
+      "side": "BUY",
+      "currency": "USD",
+      "fills": [
+        {
+          "fill_id": "C-1004-1",
+          "executed_at": "2026-04-15T14:12:26+02:00",
+          "quantity": "30",
+          "price": 213.78,
+          "fee": 2.57
+        }
+      ]
+    },
+    {
+      "order_id": "C-1005",
+      "symbol": "TSLA",
+      "side": "S",
+      "currency": "USD",
+      "fills": [
+        {
+          "fill_id": "C-1005-1",
+          "executed_at": "2026-04-16T17:57:03Z",
+          "quantity": "50",
+          "price": 216.19,
+          "fee": 4.32
+        }
+      ]
+    },
+    {
+      "order_id": "C-1006",
+      "symbol": "AZN",
+      "side": "Sell",
+      "currency": "GBP",
+      "fills": [
+        {
+          "fill_id": "C-1006-1",
+          "executed_at": "2026-04-17T13:27:56Z",
+          "quantity": "25",
+          "price": 100.9,
+          "fee": 1.01
+        }
+      ]
+    },
+    {
+      "order_id": "C-1007",
+      "symbol": "MSFT",
+      "side": "buy",
+      "currency": "USD",
+      "fills": [
+        {
+          "fill_id": "C-1007-1",
+          "executed_at": "2026-04-17T20:23:34+02:00",
+          "quantity": "6",
+          "price": 409.55,
+          "fee": 0.98
+        }
+      ]
+    },
+    {
+      "order_id": "C-1008",
+      "symbol": "ADS",
+      "side": "B",
+      "currency": "EUR",
+      "fills": [
+        {
+          "fill_id": "C-1008-1",
+          "executed_at": "2026-04-20T18:46:59Z",
+          "quantity": "25",
+          "price": 197.91,
+          "fee": 1.98
+        }
+      ]
+    },
+    {
+      "order_id": "C-1009",
+      "symbol": "MSFT",
+      "side": "BUY",
+      "currency": "USD",
+      "fills": [
+        {
+          "fill_id": "C-1009-1",
+          "executed_at": "2026-04-22T09:52:53Z",
+          "quantity": "14",
+          "price": 393.81,
+          "fee": 2.21
+        },
+        {
+          "fill_id": "C-1009-2",
+          "executed_at": "2026-04-22T09:53:29Z",
+          "quantity": "10",
+          "price": 395.61,
+          "fee": 1.58
+        },
+        {
+          "fill_id": "C-1009-3",
+          "executed_at": "2026-04-22T09:53:36Z",
+          "quantity": "1O",
+          "price": 395.61,
+          "fee": 1.58
+        }
+      ]
+    },
+    {
+      "order_id": "C-1010",
+      "symbol": "ADS",
+      "side": "buy",
+      "currency": "EUR",
+      "fills": [
+        {
+          "fill_id": "C-1010-1",
+          "executed_at": "2026-04-23T16:34:07+02:00",
+          "quantity": "9",
+          "price": 193.65,
+          "fee": 0.7
+        },
+        {
+          "fill_id": "C-1010-2",
+          "executed_at": "2026-04-23T16:34:18+02:00",
+          "quantity": "7",
+          "price": 192.37,
+          "fee": 0.54
+        },
+        {
+          "fill_id": "C-1010-3",
+          "executed_at": "2026-04-23T16:34:46+02:00",
+          "quantity": "14",
+          "price": 192.52,
+          "fee": 1.08
+        }
+      ]
+    },
+    {
+      "order_id": "C-1011",
+      "symbol": "ADS",
+      "side": "SELL",
+      "currency": "EUR",
+      "fills": [
+        {
+          "fill_id": "C-1011-1",
+          "executed_at": "2026-04-24T08:41:04Z",
+          "quantity": "55",
+          "price": 192.64,
+          "fee": 4.24
+        }
+      ]
+    },
+    {
+      "order_id": "C-1012",
+      "symbol": "AZN",
+      "side": "hold",
+      "currency": "GBP",
+      "fills": [
+        {
+          "fill_id": "C-1012-1",
+          "executed_at": "2026-04-24T08:59:33Z",
+          "quantity": "18",
+          "price": 100.12,
+          "fee": 0.72
+        }
+      ]
+    },
+    {
+      "order_id": "C-1013",
+      "symbol": "TSLA",
+      "side": "B",
+      "currency": "USD",
+      "fills": [
+        {
+          "fill_id": "C-1013-1",
+          "executed_at": "2026-04-24T17:32:09Z",
+          "quantity": "20",
+          "price": 235.64,
+          "fee": 1.89
+        }
+      ]
+    },
+    {
+      "order_id": "C-1014",
+      "symbol": "AZN",
+      "side": "S",
+      "currency": "GBP",
+      "fills": [
+        {
+          "fill_id": "C-1014-1",
+          "executed_at": "2026-04-24T18:39:33Z",
+          "quantity": "1",
+          "price": 99.59,
+          "fee": 0.1
+        }
+      ]
+    },
+    {
+      "order_id": "C-1015",
+      "symbol": "TSLA",
+      "side": "Sell",
+      "currency": "USD",
+      "fills": [
+        {
+          "fill_id": "C-1015-1",
+          "executed_at": "2026-04-28T14:17:30+02:00",
+          "quantity": "10",
+          "price": 249.2,
+          "fee": 1.0
+        }
+      ]
+    },
+    {
+      "order_id": "C-1016",
+      "symbol": "MSFT",
+      "side": "BUY",
+      "currency": "USD",
+      "fills": [
+        {
+          "fill_id": "C-1016-1",
+          "executed_at": "2026-04-28T17:04:25+02:00",
+          "quantity": "66",
+          "price": 371.85,
+          "fee": 9.82
+        },
+        {
+          "fill_id": "C-1016-2",
+          "executed_at": "2026-04-28T17:04:29+02:00",
+          "quantity": "9",
+          "price": 371.16,
+          "fee": 1.34
+        },
+        {
+          "fill_id": "C-1016-3",
+          "executed_at": "2026-04-28T17:05:00+02:00",
+          "quantity": "3",
+          "price": 370.14,
+          "fee": 0.44
+        }
+      ]
+    },
+    {
+      "order_id": "C-1017",
+      "symbol": "MSFT",
+      "side": "buy",
+      "currency": "USD",
+      "fills": [
+        {
+          "fill_id": "C-1017-1",
+          "executed_at": "2026-04-30T20:00:34+02:00",
+          "quantity": "51",
+          "price": 369.56,
+          "fee": 7.54
+        }
+      ]
+    },
+    {
+      "order_id": "C-1018",
+      "symbol": "MSFT",
+      "side": "B",
+      "currency": "USD",
+      "fills": [
+        {
+          "fill_id": "C-1018-1",
+          "executed_at": "2026-05-04T18:56:47+02:00",
+          "quantity": "50",
+          "price": 376.35,
+          "fee": 7.53
+        },
+        {
+          "fill_id": "C-1018-2",
+          "executed_at": "2026-05-04T18:57:25+02:00",
+          "quantity": "3",
+          "price": 377.71,
+          "fee": 0.45
+        }
+      ]
+    },
+    {
+      "order_id": "C-1019",
+      "symbol": "ADS",
+      "side": "BUY",
+      "currency": "EUR",
+      "fills": [
+        {
+          "fill_id": "C-1019-1",
+          "executed_at": "2026-05-05T00:40:00+02:00",
+          "quantity": "52",
+          "price": 194.52,
+          "fee": 4.05
+        }
+      ]
+    },
+    {
+      "order_id": "C-1020",
+      "symbol": "MSFT",
+      "side": "buy",
+      "currency": "USD",
+      "fills": [
+        {
+          "fill_id": "C-1020-1",
+          "executed_at": "2026-05-05T12:33:26Z",
+          "quantity": "9",
+          "price": 367.77,
+          "fee": 1.32
+        },
+        {
+          "fill_id": "C-1020-2",
+          "executed_at": "2026-05-05T12:34:05Z",
+          "quantity": "5",
+          "price": 367.48,
+          "fee": 0.73
+        },
+        {
+          "fill_id": "C-1020-3",
+          "executed_at": "2026-05-05T12:34:26Z",
+          "quantity": "1",
+          "price": 366.96,
+          "fee": 0.15
+        }
+      ]
+    },
+    {
+      "order_id": "C-1021",
+      "symbol": "AZN",
+      "side": "B",
+      "currency": "GBP",
+      "fills": [
+        {
+          "fill_id": "C-1021-1",
+          "executed_at": "2026-05-06T18:07:57Z",
+          "quantity": "12",
+          "price": 93.8,
+          "fee": 0.45
+        },
+        {
+          "fill_id": "C-1021-2",
+          "executed_at": "2026-05-06T18:08:30Z",
+          "quantity": "23",
+          "price": 93.99,
+          "fee": 0.86
+        },
+        {
+          "fill_id": "C-1021-3",
+          "executed_at": "2026-05-06T18:08:39Z",
+          "quantity": "23",
+          "price": 94.05,
+          "fee": 0.87
+        }
+      ]
+    },
+    {
+      "order_id": "C-1022",
+      "symbol": "MSFT",
+      "side": "BUY",
+      "currency": "USD",
+      "fills": [
+        {
+          "fill_id": "C-1022-1",
+          "executed_at": "2026-05-08T17:37:08+02:00",
+          "quantity": "3",
+          "price": 371.04,
+          "fee": 0.45
+        },
+        {
+          "fill_id": "C-1022-2",
+          "executed_at": "2026-05-08T17:37:37+02:00",
+          "quantity": "2",
+          "price": 371.33,
+          "fee": 0.3
+        },
+        {
+          "fill_id": "C-1022-3",
+          "executed_at": "2026-05-08T17:38:15+02:00",
+          "quantity": "7",
+          "price": 369.26,
+          "fee": 1.03
+        }
+      ]
+    },
+    {
+      "order_id": "C-1023",
+      "symbol": "ADS",
+      "side": "SELL",
+      "currency": "EUR",
+      "fills": [
+        {
+          "fill_id": "C-1023-1",
+          "executed_at": "2026-05-12T12:33:52+02:00",
+          "quantity": "30",
+          "price": 184.88,
+          "fee": 2.22
+        }
+      ]
+    },
+    {
+      "order_id": "C-1024",
+      "symbol": "TSLA",
+      "side": "buy",
+      "currency": "USD",
+      "fills": [
+        {
+          "fill_id": "C-1024-1",
+          "executed_at": "2026-05-12T14:31:13+02:00",
+          "quantity": "15",
+          "price": 234.72,
+          "fee": 1.41
+        }
+      ]
+    },
+    {
+      "order_id": "C-1025",
+      "symbol": "AZN",
+      "side": "S",
+      "currency": "GBP",
+      "fills": [
+        {
+          "fill_id": "C-1025-1",
+          "executed_at": "2026-05-18T08:30:57Z",
+          "quantity": "19",
+          "price": 89.5,
+          "fee": 0.68
+        }
+      ]
+    },
+    {
+      "order_id": "C-1026",
+      "symbol": "ADS",
+      "side": "B",
+      "currency": "EUR",
+      "fills": [
+        {
+          "fill_id": "C-1026-1",
+          "executed_at": "2026-05-19T17:25:51+02:00",
+          "quantity": "5",
+          "price": 182.53,
+          "fee": 0.37
+        }
+      ]
+    },
+    {
+      "order_id": "C-1027",
+      "symbol": "MSFT",
+      "side": "BUY",
+      "currency": "USD",
+      "fills": [
+        {
+          "fill_id": "C-1027-1",
+          "executed_at": "2026-05-20T14:59:42+02:00",
+          "quantity": "37",
+          "price": 357.58,
+          "fee": 5.29
+        }
+      ]
+    },
+    {
+      "order_id": "C-1028",
+      "symbol": "MSFT",
+      "side": "buy",
+      "currency": "USD",
+      "fills": [
+        {
+          "fill_id": "C-1028-1",
+          "executed_at": "2026-05-21T09:54:00Z",
+          "quantity": "35",
+          "price": 354.91,
+          "fee": 4.97
+        },
+        {
+          "fill_id": "C-1028-2",
+          "executed_at": "2026-05-21T09:54:25Z",
+          "quantity": "43",
+          "price": 355.4,
+          "fee": 6.11
+        }
+      ]
+    },
+    {
+      "order_id": "C-1029",
+      "symbol": "MSFT",
+      "side": "B",
+      "currency": "USD",
+      "fills": [
+        {
+          "fill_id": "C-1029-1",
+          "executed_at": "2026-05-22T17:49:21+02:00",
+          "quantity": "30",
+          "price": 352.28,
+          "fee": 4.23
+        },
+        {
+          "fill_id": "C-1029-2",
+          "executed_at": "2026-05-22T17:49:53+02:00",
+          "quantity": "21",
+          "price": 351.01,
+          "fee": 2.95
+        }
+      ]
+    },
+    {
+      "order_id": "C-1030",
+      "symbol": "AZN",
+      "side": "BUY",
+      "currency": "GBP",
+      "fills": [
+        {
+          "fill_id": "C-1030-1",
+          "executed_at": "2026-05-25T12:25:45+02:00",
+          "quantity": "48",
+          "price": 88.46,
+          "fee": 1.7
+        }
+      ]
+    },
+    {
+      "order_id": "C-1031",
+      "symbol": "AZN",
+      "side": "Sell",
+      "currency": "GBP",
+      "fills": [
+        {
+          "fill_id": "C-1031-1",
+          "executed_at": "2026-05-28T15:21:42+02:00",
+          "quantity": "31",
+          "price": 90.48,
+          "fee": 1.12
+        }
+      ]
+    },
+    {
+      "order_id": "C-1032",
+      "symbol": "MSFT",
+      "side": "buy",
+      "currency": "USD",
+      "fills": [
+        {
+          "fill_id": "C-1032-1",
+          "executed_at": "2026-05-28T14:09:01Z",
+          "quantity": "52",
+          "price": 365.3,
+          "fee": 7.6
+        }
+      ]
+    }
+  ]
+}
