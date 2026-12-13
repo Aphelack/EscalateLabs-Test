@@ -1,0 +1,9 @@
+[project]
+name = "ledger"
+version = "0.1.0"
+description = "Multi-broker trade ledger, USD FX converter, and FIFO P&L CLI"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
